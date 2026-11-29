@@ -82,43 +82,43 @@ Created charts using Matplotlib and Seaborn to understand patterns and relations
 
 ### 1. Employee Status Distribution
 
-![Employee Status Distribution](assets/chart-01-employee-status-distribution.png)
+![Employee Status Distribution](charts/Chart-01-Employee-Status.png)
 
 ### 2. Employee Distribution by Department
 
-![Employee Distribution by Department](assets/chart-02-employee-distribution-by-department.png)
+![Employee Distribution by Department](charts/Chart-02-Department-Distribution.png)
 
 ### 3. Performance Score Distribution
 
-![Performance Score Distribution](assets/chart-03-performance-score-distribution.png)
+![Performance Score Distribution](charts/Chart-03-Performance-Score.png)
 
 ### 4. Employee Engagement Distribution
 
-![Employee Engagement Distribution](assets/chart-04-employee-engagement-distribution.png)
+![Employee Engagement Distribution](charts/Chart-04-Employee-Engagement.png)
 
 ### 5. Satisfaction by Department
 
-![Satisfaction by Department](assets/chart-05-satisfaction-by-department.png)
+![Satisfaction by Department](charts/Chart-05-Employee-Satisfaction.png)
 
 ### 6. Training Outcome Distribution
 
-![Training Outcome Distribution](assets/chart-06-training-outcome-distribution.png)
+![Training Outcome Distribution](charts/Chart-06-Training-Outcome.png)
 
 ### 7. Training Cost by Training Type
 
-![Training Cost by Training Type](assets/chart-07-training-cost-by-training-type.png)
+![Training Cost by Training Type](charts/Chart-07-Training-Cost.png)
 
 ### 8. Performance by Department Heatmap
 
-![Performance by Department Heatmap](assets/chart-08-performance-by-department-heatmap.png)
+![Performance by Department Heatmap](charts/Chart-08-Department-Performance.png)
 
 ### 9. Engagement vs Satisfaction Bubble Chart
 
-![Engagement vs Satisfaction Bubble Chart](assets/chart-09-engagement-vs-satisfaction-bubble-chart.png)
+![Engagement vs Satisfaction Bubble Chart](charts/Chart-09-Engagement-vs-Satisfaction.png)
 
 ### 10. Employee Joining Trend
 
-![Employee Joining Trend](assets/chart-10-employee-joining-trend.png)
+![Employee Joining Trend](charts/Chart-10-Employee-Joining-Trend.png)
 
 ## Key Insights
 
@@ -188,27 +188,27 @@ HR-Data-Analytics-Python-Project/
 
 ├── README.md
 
-└── assets/
+└── charts/
 
-    ├── chart-01-employee-status-distribution.png
+    ├── Chart-01-Employee-Status.png
 
-    ├── chart-02-employee-distribution-by-department.png
+    ├── Chart-02-Department-Distribution.png
 
-    ├── chart-03-performance-score-distribution.png
+    ├── Chart-03-Performance-Score.png
 
-    ├── chart-04-employee-engagement-distribution.png
+    ├── Chart-04-Employee-Engagement.png
 
-    ├── chart-05-satisfaction-by-department.png
+    ├── Chart-05-Employee-Satisfaction.png
 
-    ├── chart-06-training-outcome-distribution.png
+    ├── Chart-06-Training-Outcome.png
 
-    ├── chart-07-training-cost-by-training-type.png
+    ├── Chart-07-Training-Cost.png
 
-    ├── chart-08-performance-by-department-heatmap.png
+    ├── Chart-08-Department-Performance.png
 
-    ├── chart-09-engagement-vs-satisfaction-bubble-chart.png
+    ├── Chart-09-Engagement-vs-Satisfaction.png
 
-    └── chart-10-employee-joining-trend.png
+    └── Chart-10-Employee-Joining-Trend.png
 
 ## How to Run This Project
 
