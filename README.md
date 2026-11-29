@@ -1,5 +1,5 @@
 
-# 📊 HR Data Analytics Using Python
+# 📊 HR Data Analytics 
 
 ## 📌 Project Overview
 
@@ -21,7 +21,7 @@ The project uses a detailed HR dataset containing employee information, performa
 
 **Original Dataset:** `Messy_HR_Dataset_Detailed.csv`
 
-**Cleaned Dataset:** `HR_Data_Cleaned.csv`
+**Cleaned Dataset:** `HR_Data_Analytics_Cleaned.csv`
 
 - Original dataset: 3,150 rows and 39 columns.
 - Removed 150 duplicate records.
@@ -184,7 +184,7 @@ HR-Data-Analytics-Python-Project/
 
 ├── Messy_HR_Dataset_Detailed.csv
 
-├── HR_Data_Cleaned.csv
+├── HR_Data_Analytics_Cleaned.csv
 
 ├── README.md
 
