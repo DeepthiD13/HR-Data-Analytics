@@ -178,9 +178,9 @@ Based on the analysis:
 
 ## 🗂️ Repository Structure
 
-HR-Data-Analytics-Python-Project/
+HR-Data-Analytics/
 
-├── HR_Data_Analytics_Project.ipynb
+├── HR_Data_Analytics_project.ipynb
 
 ├── Messy_HR_Dataset_Detailed.csv
 
@@ -218,7 +218,7 @@ HR-Data-Analytics-Python-Project/
 
    `pip install pandas numpy matplotlib seaborn`
 
-4. Open `HR_Data_Analytics_Project.ipynb` in Jupyter Notebook.
+4. Open `HR_Data_Analytics_project.ipynb` in Jupyter Notebook.
 5. Make sure the CSV files are in the same project directory.
 6. Run the notebook cells step by step.
 
