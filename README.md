@@ -232,6 +232,7 @@ This project helped develop practical skills in Python programming, data cleanin
 
 ## 👩‍💻 Author
 
-**Deepthi D** 
+**Deepthi D**
+
 BSc Computer Science Graduate  
 Aspiring Data Analyst
