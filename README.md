@@ -176,6 +176,9 @@ The following screenshots showcase the six pages of the completed interactive HR
 
 ![Insights and Recommendations](powerbi-dashboard/06-Insights-Recommendations.png)
 
+📥 **Download the Power BI Dashboard:**
+[HR Data Analytics Dashboard (.pbix)](powerbi-dashboard/HR-Data-Analytics-Dashboard.pbix)
+
 ## 💡 Key Insights
 
 ### 👥 Employee Insights
@@ -271,12 +274,13 @@ HR-Data-Analytics/
 │   └── Chart-10-Employee-Joining-Trend.png
 │
 └── powerbi-dashboard/
-    ├── 01-Project-Cover.png
-    ├── 02-Executive-Overview.png
-    ├── 03-Workforce-Analysis.png
-    ├── 04-Performance-Experience.png
-    ├── 05-Training-Development.png
-    └── 06-Insights-Recommendations.png
+├── 01-Project-Cover.png
+├── 02-Executive-Overview.png
+├── 03-Workforce-Analysis.png
+├── 04-Performance-Experience.png
+├── 05-Training-Development.png
+├── 06-Insights-Recommendations.png
+└── HR-Data-Analytics-Dashboard.pbix
 ```
 
 ## ▶️ How to Run This Project
