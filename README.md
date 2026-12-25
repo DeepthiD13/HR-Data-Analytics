@@ -320,6 +320,6 @@ Overall, this project demonstrates the practical application of Python-based dat
 
 **Deepthi D**
 
-🎓 BSc Computer Science Graduate
+🎓BSc Computer Science Graduate
 
-Aspiring Data Analyst
+   Aspiring Data Analyst
